@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img"
+     aria-label="A la izquierda, cinco fichas con los emblemas de cinco disciplinas: una escuadra, una balanza, una calculadora, una cruz y tres personas unidas. De ellas sale un camino punteado por el que avanza una persona con un maletín amarillo en la mano, hacia una puerta que tiene encima un birrete.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · epc-u01-ece · introducción · PROPUESTA D «llegó con su saber»
+       Concepto (DI, P29): «Buena parte de los docentes universitarios en el Perú llegó a la docencia desde una
+       disciplina de origen —ingeniería, derecho, contabilidad, salud, ciencias sociales— y desarrolló un saber
+       práctico valioso a fuerza de experiencia.» Los cinco emblemas, el maletín y la puerta son inferencia visual.
+       Único amarillo: el maletín (el saber práctico). Sin texto. -->
+  <defs>
+    <linearGradient id="ilu-intro-d-saber-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-intro-d-saber-corte"><rect width="1200" height="420" rx="18"/></clipPath>
+    <filter id="ilu-intro-d-saber-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-intro-d-saber-corte)">
+    <rect width="1200" height="420" fill="url(#ilu-intro-d-saber-fondo)"/>
+    <rect x="60" y="36" width="1080" height="348" rx="16" fill="#FFFFFF" filter="url(#ilu-intro-d-saber-sombra)"/>
+    <!-- las disciplinas de origen: ingeniería, derecho, contabilidad, salud, ciencias sociales -->
+    <g transform="translate(96 62)"><rect width="92" height="92" rx="14" fill="#E8EDF5"/><path d="M22 72V22L72 72Z" fill="none" stroke="#00417B" stroke-width="6" stroke-linejoin="round"/><path d="M36 60V46L50 60Z" fill="#3A93D0"/></g>
+    <g transform="translate(200 62)"><rect width="92" height="92" rx="14" fill="#E8EDF5"/><g fill="none" stroke="#00417B" stroke-width="6" stroke-linecap="round"><path d="M46 20V72M30 74H62M20 30H72"/><path d="M12 50Q20 62 28 50M64 50Q72 62 80 50" /><path d="M20 30L12 50M20 30L28 50M72 30L64 50M72 30L80 50" stroke-width="3"/></g></g>
+    <g transform="translate(304 62)"><rect width="92" height="92" rx="14" fill="#E8EDF5"/><rect x="24" y="16" width="44" height="60" rx="7" fill="#00417B"/><rect x="31" y="23" width="30" height="13" rx="3" fill="#FFFFFF"/><g fill="#FFFFFF"><circle cx="35" cy="47" r="4"/><circle cx="46" cy="47" r="4"/><circle cx="57" cy="47" r="4"/><circle cx="35" cy="61" r="4"/><circle cx="46" cy="61" r="4"/><circle cx="57" cy="61" r="4"/></g></g>
+    <g transform="translate(148 166)"><rect width="92" height="92" rx="14" fill="#E8EDF5"/><path d="M36 18H56V36H74V56H56V74H36V56H18V36H36Z" fill="#3A93D0"/></g>
+    <g transform="translate(252 166)"><rect width="92" height="92" rx="14" fill="#E8EDF5"/><path d="M46 26L24 64H68Z" fill="none" stroke="#00417B" stroke-width="4"/><g fill="#00417B"><circle cx="46" cy="26" r="11"/><circle cx="24" cy="64" r="11"/><circle cx="68" cy="64" r="11"/></g></g>
+    <!-- el camino hacia la docencia -->
+    <path d="M300 326H890" fill="none" stroke="#00417B" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 12" opacity=".7"/>
+    <!-- la docencia universitaria: una puerta con un birrete -->
+    <rect x="930" y="128" width="140" height="232" rx="8" fill="#E8EDF5" stroke="#00417B" stroke-width="3.5"/>
+    <circle cx="952" cy="250" r="7" fill="#00417B"/>
+    <path d="M1000 62L1052 84L1000 106L948 84Z" fill="#00417B"/>
+    <path d="M972 98V112Q1000 126 1028 112V98" fill="#1C4578"/>
+    <!-- quien llega -->
+    <circle cx="620" cy="150" r="24" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    <path d="M596 148A24 24 0 0 1 642 136Q626 144 596 148Z" fill="#00417B" transform="scale(-1 1) translate(-1240 0)"/>
+    <path d="M586 360V214Q586 180 620 180Q654 180 654 214V360Z" fill="#00417B"/>
+    <path d="M650 214L716 258" stroke="#00417B" stroke-width="13" stroke-linecap="round"/>
+    <!-- el saber práctico que trae: ÚNICO AMARILLO -->
+    <path d="M700 262V248Q700 238 710 238H744Q754 238 754 248V262" fill="none" stroke="#132B41" stroke-width="5"/>
+    <rect x="672" y="260" width="110" height="76" rx="10" fill="#F0B443"/>
+    <rect x="672" y="288" width="110" height="5" fill="#132B41" opacity=".35"/>
+  </g>
+</svg>

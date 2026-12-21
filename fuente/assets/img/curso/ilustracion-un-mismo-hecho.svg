@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img"
+     aria-label="Tres docentes miran un mismo tablero: la línea de la participación en los foros, que se mantiene arriba, cae en un tramo amarillo entre la tercera y la sexta semana y sigue abajo. Cada docente piensa algo distinto: el primero, unas barras sobre una regla; el segundo, a un estudiante que habla; el tercero, a un grupo reunido en círculo.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · epc-u01-ece · tema 2 (apertura, después de P406)
+       Concepto (DI, P406): «… convoca a tres docentes investigadores para estudiar un mismo hecho: en el programa de
+       maestría virtual, la participación en los foros académicos cae de manera sostenida entre la tercera y la
+       sexta semana».
+       Los tres globos: «Propone medir la frecuencia de intervenciones…» (P413), «Propone entrevistar a doce
+       estudiantes para comprender qué significa para ellos participar en un foro…» (P416), «Propone convocar a un
+       grupo de estudiantes y docentes para analizar juntos…» (P419).
+       Único amarillo: el tramo que cae entre la tercera y la sexta semana (el mismo hecho). Sin texto.
+       Guion en insumos/ILUSTRACIONES-tema2.md. -->
+  <defs>
+    <linearGradient id="ilu-un-mismo-hecho-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-un-mismo-hecho-corte"><rect width="1200" height="400" rx="18"/></clipPath>
+    <filter id="ilu-un-mismo-hecho-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-un-mismo-hecho-corte)">
+    <rect width="1200" height="400" fill="url(#ilu-un-mismo-hecho-fondo)"/>
+
+    <!-- Las dos tarjetas: el hecho y quienes lo miran -->
+    <g filter="url(#ilu-un-mismo-hecho-sombra)" fill="#FFFFFF">
+      <rect x="40" y="22" width="460" height="356" rx="16"/>
+      <rect x="520" y="22" width="640" height="356" rx="16"/>
+    </g>
+
+    <!-- ══ El tablero: el mismo hecho ══ -->
+    <g transform="translate(0 25)">
+    <rect x="70" y="50" width="400" height="250" rx="12" fill="#FFFFFF" stroke="#00417B" stroke-width="3"/>
+    <!-- los foros: dos globos de conversación, arriba a la derecha -->
+    <g transform="translate(388 70)">
+      <path d="M0 6Q0 0 6 0H34Q40 0 40 6V22Q40 28 34 28H16L8 36V28H6Q0 28 0 22Z" fill="#3A93D0"/>
+      <g fill="#FFFFFF"><rect x="8" y="8" width="24" height="4" rx="2"/><rect x="8" y="16" width="16" height="4" rx="2"/></g>
+      <path d="M28 34H52Q58 34 58 40V52Q58 58 52 58H50V65L43 58H34Q28 58 28 52Z" fill="#B5E3EF" stroke="#FFFFFF" stroke-width="2"/>
+    </g>
+    <!-- ejes y las ocho semanas -->
+    <path d="M110 80V262H440" fill="none" stroke="#00417B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#00417B" stroke-width="3" stroke-linecap="round" opacity=".55">
+      <line x1="140" y1="262" x2="140" y2="272"/><line x1="180" y1="262" x2="180" y2="272"/>
+      <line x1="220" y1="262" x2="220" y2="272"/><line x1="260" y1="262" x2="260" y2="272"/>
+      <line x1="300" y1="262" x2="300" y2="272"/><line x1="340" y1="262" x2="340" y2="272"/>
+      <line x1="380" y1="262" x2="380" y2="272"/><line x1="420" y1="262" x2="420" y2="272"/>
+    </g>
+    <!-- la participación: se mantiene, cae, sigue abajo -->
+    <path d="M140 112L180 116L220 113" fill="none" stroke="#00417B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M340 222L380 226L420 224" fill="none" stroke="#00417B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- ÚNICO AMARILLO: la caída sostenida entre la tercera y la sexta semana -->
+    <path d="M220 113L260 152L300 188L340 222" fill="none" stroke="#F0B443" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#FFFFFF" stroke="#00417B" stroke-width="3.5">
+      <circle cx="140" cy="112" r="6"/><circle cx="180" cy="116" r="6"/>
+      <circle cx="380" cy="226" r="6"/><circle cx="420" cy="224" r="6"/>
+    </g>
+    <g fill="#FFFFFF" stroke="#132B41" stroke-width="3.5">
+      <circle cx="220" cy="113" r="7"/><circle cx="260" cy="152" r="6"/><circle cx="300" cy="188" r="6"/><circle cx="340" cy="222" r="7"/>
+    </g>
+
+    </g>
+
+    <!-- ══ Los tres globos: tres preguntas distintas ══ -->
+    <g fill="#E8EDF5">
+      <rect x="540" y="36" width="160" height="104" rx="16"/><path d="M600 138L612 166L628 138Z"/>
+      <rect x="750" y="36" width="160" height="104" rx="16"/><path d="M810 138L822 166L838 138Z"/>
+      <rect x="960" y="36" width="160" height="104" rx="16"/><path d="M1020 138L1032 166L1048 138Z"/>
+    </g>
+
+    <!-- globo 1: medir (barras sobre una regla) -->
+    <g fill="#3A93D0">
+      <rect x="572" y="62" width="18" height="44" rx="3"/>
+      <rect x="598" y="76" width="18" height="30" rx="3"/>
+      <rect x="624" y="86" width="18" height="20" rx="3"/>
+      <rect x="650" y="94" width="18" height="12" rx="3"/>
+    </g>
+    <rect x="562" y="108" width="116" height="16" rx="4" fill="#FFFFFF" stroke="#00417B" stroke-width="2.5"/>
+    <g stroke="#00417B" stroke-width="2.5" stroke-linecap="round">
+      <line x1="576" y1="108" x2="576" y2="116"/><line x1="592" y1="108" x2="592" y2="113"/>
+      <line x1="608" y1="108" x2="608" y2="116"/><line x1="624" y1="108" x2="624" y2="113"/>
+      <line x1="640" y1="108" x2="640" y2="116"/><line x1="656" y1="108" x2="656" y2="113"/>
+      <line x1="670" y1="108" x2="670" y2="116"/>
+    </g>
+
+    <!-- globo 2: entrevistar para comprender (un estudiante que habla) -->
+    <circle cx="790" cy="76" r="13" fill="#FFFFFF" stroke="#00417B" stroke-width="4.5"/>
+    <path d="M770 126V112Q770 96 790 96Q810 96 810 112V126Z" fill="#00417B"/>
+    <path d="M826 58Q826 52 832 52H884Q890 52 890 58V88Q890 94 884 94H842L828 104L832 94Q826 94 826 88Z" fill="#FFFFFF" stroke="#00417B" stroke-width="2.5" stroke-linejoin="round"/>
+    <g fill="#00417B" opacity=".55">
+      <rect x="836" y="62" width="44" height="5" rx="2.5"/><rect x="836" y="72" width="34" height="5" rx="2.5"/><rect x="836" y="82" width="40" height="5" rx="2.5"/>
+    </g>
+
+    <!-- globo 3: convocar a un grupo de estudiantes y docentes (reunidos en círculo) -->
+    <circle cx="1040" cy="88" r="20" fill="#FFFFFF" stroke="#00417B" stroke-width="2.5"/>
+    <g fill="#00417B">
+      <circle cx="1040" cy="54" r="9"/><circle cx="1040" cy="122" r="9"/><circle cx="1010.6" cy="71" r="9"/><circle cx="1069.4" cy="105" r="9"/>
+    </g>
+    <g fill="#3A93D0">
+      <circle cx="1069.4" cy="71" r="9"/><circle cx="1010.6" cy="105" r="9"/>
+    </g>
+
+    <!-- ══ Los tres docentes, vueltos hacia el tablero ══ -->
+    <circle cx="620" cy="212" r="22" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    <path d="M598 210A22 22 0 0 1 640 198Q626 206 598 210Z" fill="#00417B"/>
+    <path d="M588 340V270Q588 240 620 240Q652 240 652 270V340Z" fill="#00417B"/>
+
+    <circle cx="830" cy="212" r="22" fill="#FFFFFF" stroke="#3A93D0" stroke-width="6"/>
+    <path d="M808 210A22 22 0 0 1 850 198Q836 206 808 210Z" fill="#3A93D0"/>
+    <path d="M798 340V270Q798 240 830 240Q862 240 862 270V340Z" fill="#3A93D0"/>
+
+    <circle cx="1040" cy="212" r="22" fill="#FFFFFF" stroke="#1C4578" stroke-width="6"/>
+    <path d="M1018 210A22 22 0 0 1 1060 198Q1046 206 1018 210Z" fill="#1C4578"/>
+    <path d="M1008 340V270Q1008 240 1040 240Q1072 240 1072 270V340Z" fill="#1C4578"/>
+
+    <!-- el piso -->
+    <rect x="548" y="338" width="584" height="12" rx="6" fill="#1C4578"/>
+    <rect x="560" y="350" width="560" height="16" fill="#B5E3EF" opacity=".6"/>
+  </g>
+</svg>

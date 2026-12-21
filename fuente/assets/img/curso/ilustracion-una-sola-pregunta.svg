@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img"
+     aria-label="Una docente, de pie junto a la pantalla donde presenta su proyecto de tesis, frente a un jurado de tres personas sentadas tras una mesa. Del jurado sale un solo globo, amarillo, con un signo de interrogación. El globo de la docente está vacío, en línea punteada.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · epc-u01-ece · tema 1 (apertura, P54 y P56)
+       Concepto (DI, P56): «El jurado la escucha con interés y, al terminar, le formula una sola pregunta […] no sabe
+       qué responder». La pantalla es «presenta su proyecto de tesis de maestría» (P54).
+       Único amarillo: el globo de la pregunta del jurado. Sin texto (el signo es un trazo, no una fuente).
+       Guion en insumos/ILUSTRACIONES-tema1.md. -->
+  <defs>
+    <linearGradient id="ilu-una-pregunta-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-una-pregunta-corte"><rect width="1200" height="400" rx="18"/></clipPath>
+    <filter id="ilu-una-pregunta-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-una-pregunta-corte)">
+    <rect width="1200" height="400" fill="url(#ilu-una-pregunta-fondo)"/>
+    <rect x="60" y="32" width="1080" height="336" rx="16" fill="#FFFFFF" filter="url(#ilu-una-pregunta-sombra)"/>
+
+    <!-- el piso -->
+    <line x1="100" y1="340" x2="1100" y2="340" stroke="#B5E3EF" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- la pantalla con el proyecto de tesis -->
+    <line x1="200" y1="236" x2="200" y2="338" stroke="#1C4578" stroke-width="6" stroke-linecap="round"/>
+    <line x1="170" y1="338" x2="230" y2="338" stroke="#1C4578" stroke-width="6" stroke-linecap="round"/>
+    <rect x="104" y="92" width="192" height="144" rx="10" fill="#E8EDF5" stroke="#00417B" stroke-width="3"/>
+    <rect x="124" y="114" width="118" height="12" rx="6" fill="#00417B"/>
+    <g fill="#00417B" opacity=".5">
+      <rect x="124" y="144" width="152" height="6" rx="3"/>
+      <rect x="124" y="162" width="136" height="6" rx="3"/>
+      <rect x="124" y="180" width="148" height="6" rx="3"/>
+      <rect x="124" y="198" width="96" height="6" rx="3"/>
+    </g>
+
+    <!-- la docente: presenta, de pie -->
+    <path d="M352 246L306 214" stroke="#3A93D0" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="380" cy="186" r="22" fill="#FFFFFF" stroke="#3A93D0" stroke-width="6"/>
+    <path d="M358 184A22 22 0 0 1 400 172Q386 180 358 184Z" fill="#3A93D0"/>
+    <path d="M348 340V244Q348 214 380 214Q412 214 412 244V340Z" fill="#3A93D0"/>
+
+    <!-- su globo: vacío -->
+    <g fill="#FFFFFF" stroke="#3A93D0" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M432 84H528Q544 84 544 100V128Q544 144 528 144H452L420 162L430 144Q416 142 416 128V100Q416 84 432 84Z"/>
+    </g>
+
+    <!-- la única pregunta del jurado: ÚNICO AMARILLO -->
+    <path d="M620 56H740Q758 56 758 74V124Q758 142 740 142H738L768 166L712 142H620Q602 142 602 124V74Q602 56 620 56Z" fill="#F0B443"/>
+    <path d="M666 90a14 14 0 1 1 22 11c-6 4-8 7-8 13" fill="none" stroke="#132B41" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="680" cy="126" r="4.5" fill="#132B41"/>
+
+    <!-- el jurado: tres personas tras la mesa -->
+    <g>
+      <circle cx="800" cy="192" r="22" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+      <path d="M778 190A22 22 0 0 1 820 178Q806 186 778 190Z" fill="#00417B"/>
+      <path d="M768 270V250Q768 220 800 220Q832 220 832 250V270Z" fill="#00417B"/>
+
+      <circle cx="905" cy="192" r="22" fill="#FFFFFF" stroke="#1C4578" stroke-width="6"/>
+      <path d="M883 190A22 22 0 0 1 925 178Q911 186 883 190Z" fill="#1C4578"/>
+      <path d="M873 270V250Q873 220 905 220Q937 220 937 250V270Z" fill="#1C4578"/>
+
+      <circle cx="1010" cy="192" r="22" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+      <path d="M988 190A22 22 0 0 1 1030 178Q1016 186 988 190Z" fill="#00417B"/>
+      <path d="M978 270V250Q978 220 1010 220Q1042 220 1042 250V270Z" fill="#00417B"/>
+    </g>
+    <!-- la mesa -->
+    <rect x="720" y="264" width="370" height="16" rx="6" fill="#132B41"/>
+    <rect x="734" y="280" width="342" height="60" fill="#B5E3EF" opacity=".6"/>
+    <!-- las hojas del jurado -->
+    <g fill="#FFFFFF" stroke="#00417B" stroke-width="2">
+      <rect x="778" y="254" width="44" height="10" rx="2"/>
+      <rect x="883" y="254" width="44" height="10" rx="2"/>
+      <rect x="988" y="254" width="44" height="10" rx="2"/>
+    </g>
+  </g>
+</svg>

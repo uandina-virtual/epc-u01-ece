@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img"
+     aria-label="Dos momentos del mismo grupo de ocho estudiantes. En la medición inicial están los ocho, cada uno con su hoja: cinco tienen una barra alta y tres, una barra baja. En la medición final quedan cinco, todos de barra alta; los tres de barra baja son siluetas amarillas vacías, sin hoja.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · epc-u01-ece · tema 2 (cuerpo · 2.1, después de P567)
+       Concepto (DI, P567): «… es normal que una proporción de estudiantes no responda la medición final […] quienes
+       abandonan suelen diferir sistemáticamente de quienes permanecen, precisamente en las variables de interés».
+       La barra de cada hoja es la variable medida al inicio (P571: «si difieren de los retenidos en las variables
+       medidas al inicio»). Que los perdidos sean los de barra baja es la forma de dibujar «difieren
+       sistemáticamente»; el DI no dice en qué sentido.
+       Único amarillo: los tres lugares de quienes no responden la medición final. Sin texto.
+       Guion en insumos/ILUSTRACIONES-tema2.md. -->
+  <defs>
+    <linearGradient id="ilu-no-llegan-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-no-llegan-corte"><rect width="1200" height="420" rx="18"/></clipPath>
+    <filter id="ilu-no-llegan-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-no-llegan-corte)">
+    <rect width="1200" height="420" fill="url(#ilu-no-llegan-fondo)"/>
+
+    <!-- Los dos momentos -->
+    <g filter="url(#ilu-no-llegan-sombra)" fill="#FFFFFF">
+      <rect x="60" y="36" width="500" height="348" rx="16"/>
+      <rect x="640" y="36" width="500" height="348" rx="16"/>
+    </g>
+    <path d="M584 210H616M606 200L616 210L606 220" fill="none" stroke="#00417B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+
+    <!-- ══ Medición inicial: los ocho ══ -->
+    <g fill="#FFFFFF" stroke="#00417B" stroke-width="5">
+      <circle cx="114" cy="112" r="16"/><circle cx="170" cy="112" r="16"/><circle cx="226" cy="112" r="16"/><circle cx="282" cy="112" r="16"/>
+      <circle cx="338" cy="112" r="16"/><circle cx="394" cy="112" r="16"/><circle cx="450" cy="112" r="16"/><circle cx="506" cy="112" r="16"/>
+    </g>
+    <g fill="#00417B">
+      <path d="M94 204V152Q94 132 114 132Q134 132 134 152V204Z"/>
+      <path d="M150 204V152Q150 132 170 132Q190 132 190 152V204Z"/>
+      <path d="M206 204V152Q206 132 226 132Q246 132 246 152V204Z"/>
+      <path d="M262 204V152Q262 132 282 132Q302 132 302 152V204Z"/>
+      <path d="M318 204V152Q318 132 338 132Q358 132 358 152V204Z"/>
+      <path d="M374 204V152Q374 132 394 132Q414 132 414 152V204Z"/>
+      <path d="M430 204V152Q430 132 450 132Q470 132 470 152V204Z"/>
+      <path d="M486 204V152Q486 132 506 132Q526 132 526 152V204Z"/>
+    </g>
+    <!-- las hojas de la medición inicial -->
+    <g fill="#E8EDF5" stroke="#00417B" stroke-width="2.5">
+      <rect x="93" y="232" width="42" height="100" rx="5"/><rect x="149" y="232" width="42" height="100" rx="5"/>
+      <rect x="205" y="232" width="42" height="100" rx="5"/><rect x="261" y="232" width="42" height="100" rx="5"/>
+      <rect x="317" y="232" width="42" height="100" rx="5"/><rect x="373" y="232" width="42" height="100" rx="5"/>
+      <rect x="429" y="232" width="42" height="100" rx="5"/><rect x="485" y="232" width="42" height="100" rx="5"/>
+    </g>
+    <!-- la variable de interés: alta, baja, alta, alta, baja, alta, baja, alta -->
+    <g fill="#3A93D0">
+      <rect x="104" y="248" width="20" height="76" rx="3"/>
+      <rect x="160" y="302" width="20" height="22" rx="3"/>
+      <rect x="216" y="254" width="20" height="70" rx="3"/>
+      <rect x="272" y="244" width="20" height="80" rx="3"/>
+      <rect x="328" y="306" width="20" height="18" rx="3"/>
+      <rect x="384" y="250" width="20" height="74" rx="3"/>
+      <rect x="440" y="300" width="20" height="24" rx="3"/>
+      <rect x="496" y="246" width="20" height="78" rx="3"/>
+    </g>
+
+    <!-- ══ Medición final: quedan cinco ══ -->
+    <g fill="#FFFFFF" stroke="#00417B" stroke-width="5">
+      <circle cx="694" cy="112" r="16"/><circle cx="806" cy="112" r="16"/><circle cx="862" cy="112" r="16"/><circle cx="974" cy="112" r="16"/><circle cx="1086" cy="112" r="16"/>
+    </g>
+    <g fill="#00417B">
+      <path d="M674 204V152Q674 132 694 132Q714 132 714 152V204Z"/>
+      <path d="M786 204V152Q786 132 806 132Q826 132 826 152V204Z"/>
+      <path d="M842 204V152Q842 132 862 132Q882 132 882 152V204Z"/>
+      <path d="M954 204V152Q954 132 974 132Q994 132 994 152V204Z"/>
+      <path d="M1066 204V152Q1066 132 1086 132Q1106 132 1106 152V204Z"/>
+    </g>
+    <g fill="#E8EDF5" stroke="#00417B" stroke-width="2.5">
+      <rect x="673" y="232" width="42" height="100" rx="5"/><rect x="785" y="232" width="42" height="100" rx="5"/>
+      <rect x="841" y="232" width="42" height="100" rx="5"/><rect x="953" y="232" width="42" height="100" rx="5"/>
+      <rect x="1065" y="232" width="42" height="100" rx="5"/>
+    </g>
+    <g fill="#3A93D0">
+      <rect x="684" y="248" width="20" height="76" rx="3"/>
+      <rect x="796" y="254" width="20" height="70" rx="3"/>
+      <rect x="852" y="244" width="20" height="80" rx="3"/>
+      <rect x="964" y="250" width="20" height="74" rx="3"/>
+      <rect x="1076" y="246" width="20" height="78" rx="3"/>
+    </g>
+    <!-- ÚNICO AMARILLO: los tres que no responden la medición final (los de barra baja) -->
+    <g fill="#F0B443">
+      <circle cx="750" cy="112" r="18.5"/><circle cx="918" cy="112" r="18.5"/><circle cx="1030" cy="112" r="18.5"/>
+      <path d="M730 204V152Q730 132 750 132Q770 132 770 152V204Z"/>
+      <path d="M898 204V152Q898 132 918 132Q938 132 938 152V204Z"/>
+      <path d="M1010 204V152Q1010 132 1030 132Q1050 132 1050 152V204Z"/>
+    </g>
+    <g fill="#FFFFFF">
+      <circle cx="750" cy="112" r="13"/><circle cx="918" cy="112" r="13"/><circle cx="1030" cy="112" r="13"/>
+      <path d="M735.500 199V152Q735.500 137 750 137Q764.500 137 764.500 152V199Z"/>
+      <path d="M903.500 199V152Q903.500 137 918 137Q932.500 137 932.500 152V199Z"/>
+      <path d="M1015.500 199V152Q1015.500 137 1030 137Q1044.500 137 1044.500 152V199Z"/>
+    </g>
+    <!-- sus hojas no están: solo el lugar -->
+    <g fill="none" stroke="#00417B" stroke-width="2.5" stroke-dasharray="4 7" stroke-linecap="round" opacity=".45">
+      <rect x="729" y="232" width="42" height="100" rx="5"/><rect x="897" y="232" width="42" height="100" rx="5"/><rect x="1009" y="232" width="42" height="100" rx="5"/>
+    </g>
+  </g>
+</svg>

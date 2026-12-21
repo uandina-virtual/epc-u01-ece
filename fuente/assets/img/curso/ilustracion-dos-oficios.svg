@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img"
+     aria-label="Dos escenas en la misma aula, con el mismo tablero al fondo y la misma persona. En la primera, de pie junto al tablero, lo señala frente a tres estudiantes sentados. En la segunda, sentada a una mesa, escribe en un cuaderno amarillo.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · epc-u01-ece · introducción (después del primer párrafo)
+       Concepto (DI, «Introducción», primera frase del primer párrafo): «Enseñar en la universidad y producir
+       conocimiento sobre la enseñanza universitaria son dos oficios distintos, aunque se ejerzan en la misma aula
+       y por la misma persona.» El tablero idéntico en las dos tarjetas es «la misma aula»; la figura del mismo
+       color y el mismo peinado, «la misma persona». El aula sin estudiantes de la segunda escena es inferencia
+       visual (el DI no dice cuándo se ejerce el segundo oficio).
+       Único amarillo: el cuaderno (el segundo oficio, del que «se ocupa» la asignatura). Sin texto.
+       Guion en insumos/ILUSTRACIONES-introduccion.md. -->
+  <defs>
+    <linearGradient id="ilu-dos-oficios-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-dos-oficios-corte"><rect width="1200" height="420" rx="18"/></clipPath>
+    <filter id="ilu-dos-oficios-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-dos-oficios-corte)">
+    <rect width="1200" height="420" fill="url(#ilu-dos-oficios-fondo)"/>
+
+    <!-- Las dos tarjetas: dos oficios -->
+    <g filter="url(#ilu-dos-oficios-sombra)" fill="#FFFFFF">
+      <rect x="60" y="36" width="500" height="348" rx="16"/>
+      <rect x="640" y="36" width="500" height="348" rx="16"/>
+    </g>
+
+    <!-- ══ Escena 1: enseñar en la universidad ══ -->
+    <!-- el tablero del aula -->
+    <rect x="230" y="60" width="280" height="116" rx="10" fill="#E8EDF5" stroke="#00417B" stroke-width="3"/>
+    <rect x="250" y="80" width="110" height="10" rx="5" fill="#00417B"/>
+    <g fill="#00417B" opacity=".4">
+      <rect x="250" y="106" width="150" height="9" rx="4.5"/>
+      <rect x="250" y="126" width="120" height="9" rx="4.5"/>
+      <rect x="250" y="146" width="140" height="9" rx="4.5"/>
+    </g>
+    <circle cx="456" cy="124" r="24" fill="none" stroke="#3A93D0" stroke-width="5"/>
+    <!-- quien enseña, de pie, señala el tablero -->
+    <circle cx="140" cy="156" r="22" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    <path d="M118 154A22 22 0 0 1 160 142Q146 150 118 154Z" fill="#00417B"/>
+    <path d="M108 360V214Q108 184 140 184Q172 184 172 214V360Z" fill="#00417B"/>
+    <path d="M166 210L232 150" stroke="#00417B" stroke-width="13" stroke-linecap="round"/>
+    <!-- tres estudiantes, de espaldas -->
+    <g fill="#3A93D0">
+      <circle cx="290" cy="270" r="20"/>
+      <path d="M258 360V328Q258 298 290 298Q322 298 322 328V360Z"/>
+      <circle cx="390" cy="270" r="20"/>
+      <path d="M358 360V328Q358 298 390 298Q422 298 422 328V360Z"/>
+      <circle cx="490" cy="270" r="20"/>
+      <path d="M458 360V328Q458 298 490 298Q522 298 522 328V360Z"/>
+    </g>
+
+    <!-- ══ Escena 2: producir conocimiento sobre la enseñanza ══ -->
+    <!-- el mismo tablero: la misma aula -->
+    <rect x="810" y="60" width="280" height="116" rx="10" fill="#E8EDF5" stroke="#00417B" stroke-width="3"/>
+    <rect x="830" y="80" width="110" height="10" rx="5" fill="#00417B"/>
+    <g fill="#00417B" opacity=".4">
+      <rect x="830" y="106" width="150" height="9" rx="4.5"/>
+      <rect x="830" y="126" width="120" height="9" rx="4.5"/>
+      <rect x="830" y="146" width="140" height="9" rx="4.5"/>
+    </g>
+    <circle cx="1036" cy="124" r="24" fill="none" stroke="#3A93D0" stroke-width="5"/>
+    <!-- la misma persona, sentada a la mesa -->
+    <circle cx="840" cy="222" r="22" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    <path d="M818 220A22 22 0 0 1 860 208Q846 216 818 220Z" fill="#00417B"/>
+    <path d="M808 300V280Q808 250 840 250Q872 250 872 280V300Z" fill="#00417B"/>
+    <!-- el cuaderno en que escribe: ÚNICO AMARILLO -->
+    <g transform="rotate(-6 950 272)">
+      <rect x="900" y="244" width="100" height="56" rx="5" fill="#F0B443"/>
+      <line x1="950" y1="248" x2="950" y2="296" stroke="#132B41" stroke-width="2" opacity=".45"/>
+      <g fill="#132B41" opacity=".5">
+        <rect x="909" y="256" width="32" height="4" rx="2"/>
+        <rect x="909" y="266" width="26" height="4" rx="2"/>
+        <rect x="909" y="276" width="30" height="4" rx="2"/>
+        <rect x="959" y="256" width="30" height="4" rx="2"/>
+      </g>
+    </g>
+    <path d="M866 276L906 284" stroke="#00417B" stroke-width="12" stroke-linecap="round"/>
+    <!-- la mesa -->
+    <rect x="740" y="296" width="340" height="16" rx="6" fill="#1C4578"/>
+    <rect x="752" y="312" width="316" height="48" fill="#B5E3EF" opacity=".6"/>
+  </g>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img"
+     aria-label="A la izquierda, un estudiante frente a su computador; sobre su cabeza, una nube de pensamiento amarilla. Una línea punteada va del computador a la pantalla de una plataforma con tres registros: un clic, un reloj y una lista de actividades marcadas. Ninguna línea lleva la nube amarilla a la plataforma.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · epc-u01-ece · tema 1 (cuerpo · 1.2, después de P383)
+       Concepto (DI, P383): «Un clic, el tiempo de conexión o la cantidad de actividades realizadas son registros de una
+       actividad digital, pero no necesariamente evidencias de comprensión o aprendizaje.»
+       El estudiante es inferencia visual de «comprensión o aprendizaje» (alguien aprende).
+       Único amarillo: la nube (lo que el estudiante comprende, que queda fuera de los registros). Sin texto.
+       Guion en insumos/ILUSTRACIONES-tema1.md. -->
+  <defs>
+    <linearGradient id="ilu-registros-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-registros-corte"><rect width="1200" height="400" rx="18"/></clipPath>
+    <filter id="ilu-registros-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-registros-corte)">
+    <rect width="1200" height="400" fill="url(#ilu-registros-fondo)"/>
+    <rect x="60" y="32" width="1080" height="336" rx="16" fill="#FFFFFF" filter="url(#ilu-registros-sombra)"/>
+
+    <!-- lo que el estudiante comprende: ÚNICO AMARILLO -->
+    <g fill="#F0B443">
+      <rect x="236" y="58" width="170" height="74" rx="37"/>
+      <circle cx="226" cy="146" r="9"/>
+      <circle cx="208" cy="162" r="5.5"/>
+    </g>
+
+    <!-- el estudiante, frente a su computador -->
+    <circle cx="180" cy="204" r="22" fill="#FFFFFF" stroke="#3A93D0" stroke-width="6"/>
+    <path d="M158 202A22 22 0 0 1 200 190Q186 198 158 202Z" fill="#3A93D0" transform="scale(-1 1) translate(-360 0)"/>
+    <path d="M148 292V262Q148 232 180 232Q212 232 212 262V292Z" fill="#3A93D0"/>
+    <path d="M206 256L282 276" stroke="#3A93D0" stroke-width="13" stroke-linecap="round"/>
+    <!-- el computador -->
+    <path d="M318 222H400Q406 222 406 228V280H312V228Q312 222 318 222Z" fill="#E8EDF5" stroke="#00417B" stroke-width="3"/>
+    <rect x="290" y="278" width="138" height="8" rx="4" fill="#00417B"/>
+    <!-- la mesa -->
+    <rect x="110" y="286" width="350" height="16" rx="6" fill="#1C4578"/>
+    <rect x="122" y="302" width="326" height="44" fill="#B5E3EF" opacity=".6"/>
+
+    <!-- del computador a la plataforma -->
+    <g fill="none" stroke="#00417B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".7">
+      <path d="M440 250H540" stroke-dasharray="2 9"/>
+      <path d="M536 239L549 250L536 261"/>
+    </g>
+
+    <!-- la plataforma y sus registros -->
+    <rect x="570" y="70" width="520" height="260" rx="14" fill="#E8EDF5" stroke="#00417B" stroke-width="3"/>
+    <path d="M584 71.5H1076Q1088.5 71.5 1088.5 84V106H571.5V84Q571.5 71.5 584 71.5Z" fill="#00417B"/>
+    <g fill="#FFFFFF" opacity=".85">
+      <circle cx="594" cy="89" r="5"/><circle cx="612" cy="89" r="5"/><circle cx="630" cy="89" r="5"/>
+    </g>
+    <g fill="#FFFFFF">
+      <rect x="594" y="128" width="146" height="180" rx="10"/>
+      <rect x="757" y="128" width="146" height="180" rx="10"/>
+      <rect x="920" y="128" width="146" height="180" rx="10"/>
+    </g>
+
+    <!-- registro 1: un clic -->
+    <g transform="translate(652 180)">
+      <path d="M0 0V46L12 35L20 54L29 50L21 32H37Z" fill="#00417B" stroke="#00417B" stroke-width="3" stroke-linejoin="round"/>
+      <g stroke="#3A93D0" stroke-width="4" stroke-linecap="round">
+        <line x1="-10" y1="-10" x2="-20" y2="-20"/>
+        <line x1="2" y1="-14" x2="2" y2="-28"/>
+        <line x1="-14" y1="2" x2="-28" y2="2"/>
+      </g>
+    </g>
+    <rect x="620" y="270" width="94" height="8" rx="4" fill="#3A93D0" opacity=".45"/>
+
+    <!-- registro 2: el tiempo de conexión -->
+    <circle cx="830" cy="204" r="38" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    <path d="M830 180V204L848 216" fill="none" stroke="#00417B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="783" y="270" width="94" height="8" rx="4" fill="#3A93D0" opacity=".45"/>
+
+    <!-- registro 3: la cantidad de actividades realizadas -->
+    <g>
+      <g fill="#3A93D0">
+        <rect x="948" y="156" width="20" height="20" rx="5"/>
+        <rect x="948" y="188" width="20" height="20" rx="5"/>
+        <rect x="948" y="220" width="20" height="20" rx="5"/>
+        <rect x="948" y="252" width="20" height="20" rx="5"/>
+      </g>
+      <g fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M953 166L957 170L964 162"/>
+        <path d="M953 198L957 202L964 194"/>
+        <path d="M953 230L957 234L964 226"/>
+        <path d="M953 262L957 266L964 258"/>
+      </g>
+      <g fill="#00417B" opacity=".5">
+        <rect x="978" y="162" width="62" height="8" rx="4"/>
+        <rect x="978" y="194" width="50" height="8" rx="4"/>
+        <rect x="978" y="226" width="58" height="8" rx="4"/>
+        <rect x="978" y="258" width="44" height="8" rx="4"/>
+      </g>
+    </g>
+  </g>
+</svg>
